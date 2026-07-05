@@ -1,0 +1,200 @@
+1::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+2::4, 6, 8, ?::10::11::12::13::A::The pattern increases by 2 each step.
+3::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+4::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+5::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+6::6, 8, 10, ?::12::13::14::15::A::The pattern increases by 2 each step.
+7::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+8::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+9::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+10::8, 10, 12, ?::14::15::16::17::A::The pattern increases by 2 each step.
+11::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+12::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+13::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+14::10, 12, 14, ?::16::17::18::19::A::The pattern increases by 2 each step.
+15::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+16::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+17::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+18::12, 14, 16, ?::18::19::20::21::A::The pattern increases by 2 each step.
+19::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+20::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+21::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+22::14, 16, 18, ?::20::21::22::23::A::The pattern increases by 2 each step.
+23::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+24::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+25::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+26::16, 18, 20, ?::22::23::24::25::A::The pattern increases by 2 each step.
+27::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+28::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+29::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+30::18, 20, 22, ?::24::25::26::27::A::The pattern increases by 2 each step.
+31::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+32::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+33::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+34::20, 22, 24, ?::26::27::28::29::A::The pattern increases by 2 each step.
+35::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+36::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+37::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+38::22, 24, 26, ?::28::29::30::31::A::The pattern increases by 2 each step.
+39::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+40::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+41::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+42::24, 26, 28, ?::30::31::32::33::A::The pattern increases by 2 each step.
+43::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+44::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+45::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+46::26, 28, 30, ?::32::33::34::35::A::The pattern increases by 2 each step.
+47::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+48::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+49::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+50::28, 30, 32, ?::34::35::36::37::A::The pattern increases by 2 each step.
+51::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+52::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+53::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+54::30, 32, 34, ?::36::37::38::39::A::The pattern increases by 2 each step.
+55::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+56::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+57::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+58::32, 34, 36, ?::38::39::40::41::A::The pattern increases by 2 each step.
+59::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+60::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+61::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+62::34, 36, 38, ?::40::41::42::43::A::The pattern increases by 2 each step.
+63::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+64::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+65::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+66::36, 38, 40, ?::42::43::44::45::A::The pattern increases by 2 each step.
+67::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+68::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+69::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+70::38, 40, 42, ?::44::45::46::47::A::The pattern increases by 2 each step.
+71::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+72::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+73::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+74::40, 42, 44, ?::46::47::48::49::A::The pattern increases by 2 each step.
+75::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+76::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+77::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+78::42, 44, 46, ?::48::49::50::51::A::The pattern increases by 2 each step.
+79::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+80::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+81::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+82::44, 46, 48, ?::50::51::52::53::A::The pattern increases by 2 each step.
+83::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+84::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+85::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+86::46, 48, 50, ?::52::53::54::55::A::The pattern increases by 2 each step.
+87::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+88::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+89::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+90::48, 50, 52, ?::54::55::56::57::A::The pattern increases by 2 each step.
+91::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+92::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+93::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+94::50, 52, 54, ?::56::57::58::59::A::The pattern increases by 2 each step.
+95::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+96::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+97::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+98::52, 54, 56, ?::58::59::60::61::A::The pattern increases by 2 each step.
+99::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+100::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+101::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+102::54, 56, 58, ?::60::61::62::63::A::The pattern increases by 2 each step.
+103::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+104::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+105::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+106::56, 58, 60, ?::62::63::64::65::A::The pattern increases by 2 each step.
+107::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+108::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+109::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+110::58, 60, 62, ?::64::65::66::67::A::The pattern increases by 2 each step.
+111::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+112::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+113::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+114::60, 62, 64, ?::66::67::68::69::A::The pattern increases by 2 each step.
+115::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+116::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+117::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+118::62, 64, 66, ?::68::69::70::71::A::The pattern increases by 2 each step.
+119::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+120::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+121::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+122::64, 66, 68, ?::70::71::72::73::A::The pattern increases by 2 each step.
+123::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+124::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+125::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+126::66, 68, 70, ?::72::73::74::75::A::The pattern increases by 2 each step.
+127::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+128::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+129::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+130::68, 70, 72, ?::74::75::76::77::A::The pattern increases by 2 each step.
+131::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+132::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+133::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+134::70, 72, 74, ?::76::77::78::79::A::The pattern increases by 2 each step.
+135::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+136::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+137::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+138::72, 74, 76, ?::78::79::80::81::A::The pattern increases by 2 each step.
+139::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+140::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+141::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+142::74, 76, 78, ?::80::81::82::83::A::The pattern increases by 2 each step.
+143::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+144::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+145::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+146::76, 78, 80, ?::82::83::84::85::A::The pattern increases by 2 each step.
+147::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+148::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+149::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+150::78, 80, 82, ?::84::85::86::87::A::The pattern increases by 2 each step.
+151::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+152::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+153::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+154::80, 82, 84, ?::86::87::88::89::A::The pattern increases by 2 each step.
+155::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+156::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+157::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+158::82, 84, 86, ?::88::89::90::91::A::The pattern increases by 2 each step.
+159::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+160::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+161::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+162::84, 86, 88, ?::90::91::92::93::A::The pattern increases by 2 each step.
+163::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+164::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+165::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+166::86, 88, 90, ?::92::93::94::95::A::The pattern increases by 2 each step.
+167::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+168::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+169::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+170::88, 90, 92, ?::94::95::96::97::A::The pattern increases by 2 each step.
+171::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+172::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+173::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+174::90, 92, 94, ?::96::97::98::99::A::The pattern increases by 2 each step.
+175::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+176::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+177::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+178::92, 94, 96, ?::98::99::100::101::A::The pattern increases by 2 each step.
+179::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+180::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+181::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+182::94, 96, 98, ?::100::101::102::103::A::The pattern increases by 2 each step.
+183::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+184::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+185::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+186::96, 98, 100, ?::102::103::104::105::A::The pattern increases by 2 each step.
+187::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+188::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+189::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+190::98, 100, 102, ?::104::105::106::107::A::The pattern increases by 2 each step.
+191::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+192::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+193::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+194::100, 102, 104, ?::106::107::108::109::A::The pattern increases by 2 each step.
+195::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+196::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.
+197::Which word is most similar to 'Happy'?::Joyful::Tiny::Slow::Rough::A::Joyful means happy, making it the best synonym.
+198::102, 104, 106, ?::108::109::110::111::A::The pattern increases by 2 each step.
+199::Dog is to Puppy as Cat is to ?::Kitten::Cub::Calf::Foal::A::A kitten is a young cat, just as a puppy is a young dog.
+200::Which item does not belong?::Apple::Banana::Orange::Chair::D::Apple, banana, and orange are fruits; chair is furniture.

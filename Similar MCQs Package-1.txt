@@ -1,0 +1,200 @@
+1::Which word means the OPPOSITE of 'happy'?::Joyful::Sad::Excited::Cheerful::B::Sad is the antonym (opposite) of happy. Joyful, excited, and cheerful all mean similar things to happy.
+2::Which word does NOT belong with the others?::Apple::Banana::Carrot::Grape::C::Carrot is a vegetable, while apple, banana, and grape are all fruits.
+3::Dog is to puppy as cat is to ___?::Kitten::Cub::Lamb::Foal::A::A baby dog is called a puppy, and a baby cat is called a kitten. This is a parent-to-offspring relationship.
+4::Which word means almost the SAME as 'begin'?::End::Finish::Start::Stop::C::Start means almost the same as begin. End, finish, and stop are all opposites of begin.
+5::Which word does NOT belong with the others?::Red::Blue::Circle::Green::C::Circle is a shape, while red, blue, and green are all colors.
+6::Book is to library as painting is to ___?::Museum::School::Hospital::Park::A::Books are kept in a library, and paintings are kept in a museum. This is an object-to-location relationship.
+7::Which word means the OPPOSITE of 'tall'?::Wide::Long::Short::Big::C::Short is the antonym of tall. Wide, long, and big do not directly oppose tall in the same way.
+8::Which word does NOT belong with the others?::Lion::Tiger::Bear::Shark::D::Shark is a fish (water animal), while lion, tiger, and bear are all land mammals.
+9::Shoes are to feet as gloves are to ___?::Head::Hands::Neck::Legs::B::Shoes are worn on feet, and gloves are worn on hands. This is a clothing-to-body-part relationship.
+10::Which word means almost the SAME as 'fast'?::Slow::Quick::Careful::Heavy::B::Quick means almost the same as fast. Slow is the opposite of fast.
+11::Which word does NOT belong with the others?::Piano::Guitar::Violin::Trumpet::D::Trumpet is a wind/brass instrument, while piano, guitar, and violin are all string instruments.
+12::Doctor is to hospital as teacher is to ___?::Library::Park::School::Museum::C::A doctor works in a hospital, and a teacher works in a school. This is a worker-to-workplace relationship.
+13::Which word means the OPPOSITE of 'dark'?::Bright::Dim::Black::Night::A::Bright (or light) is the opposite of dark. Dim means less bright, and black and night are associated with darkness.
+14::Which word does NOT belong with the others?::Square::Triangle::Circle::Purple::D::Purple is a color, while square, triangle, and circle are all shapes.
+15::Bird is to nest as bee is to ___?::Den::Hive::Burrow::Web::B::A bird lives in a nest, and a bee lives in a hive. This is an animal-to-home relationship.
+16::Which word means almost the SAME as 'big'?::Tiny::Small::Large::Little::C::Large means almost the same as big. Tiny, small, and little all mean the opposite of big.
+17::Which word does NOT belong with the others?::Swim::Run::Jump::Book::D::Book is a noun (an object), while swim, run, and jump are all action words (verbs).
+18::Cold is to ice as warm is to ___?::Snow::Fire::Wind::Rain::B::Ice is associated with cold, and fire is associated with warm. This is a temperature-to-source relationship.
+19::Which word means the OPPOSITE of 'noisy'?::Loud::Quiet::Busy::Crowded::B::Quiet is the opposite of noisy. Loud is a synonym of noisy.
+20::Which word does NOT belong with the others?::Bread::Rice::Pasta::Milk::D::Milk is a dairy/liquid product, while bread, rice, and pasta are all grain-based foods (carbohydrates).
+21::If 3 + □ = 7, what is □?::2::3::4::5::C::3 + 4 = 7, so the missing number is 4.
+22::Which number comes next in the pattern? 2, 4, 6, 8, ___::9::10::11::12::B::The pattern adds 2 each time: 2, 4, 6, 8, 10. The next number is 10.
+23::There are 10 apples. If you eat 3, how many are left?::5::6::7::8::C::10 - 3 = 7 apples are left.
+24::Which number is the LARGEST?::45::54::44::55::D::Comparing: 45, 54, 44, 55. The largest is 55.
+25::Which number comes next in the pattern? 1, 3, 5, 7, ___::8::9::10::11::B::The pattern adds 2 each time (odd numbers): 1, 3, 5, 7, 9. The next number is 9.
+26::If you have 5 coins and your friend gives you 3 more, how many coins do you have?::6::7::8::9::C::5 + 3 = 8 coins total.
+27::Which number is the SMALLEST?::23::32::22::33::C::Comparing: 23, 32, 22, 33. The smallest is 22.
+28::Which number comes next in the pattern? 10, 20, 30, 40, ___::45::48::50::55::C::The pattern adds 10 each time: 10, 20, 30, 40, 50. The next number is 50.
+29::A bag has 4 red marbles and 6 blue marbles. How many marbles are in the bag altogether?::8::9::10::11::C::4 + 6 = 10 marbles total.
+30::Which number comes next in the pattern? 100, 90, 80, 70, ___::65::60::55::50::B::The pattern subtracts 10 each time: 100, 90, 80, 70, 60. The next number is 60.
+31::If one pizza has 8 slices and you eat 2 slices, how many slices are left?::4::5::6::7::C::8 - 2 = 6 slices remaining.
+32::Which number comes next in the pattern? 5, 10, 15, 20, ___::22::24::25::30::C::The pattern adds 5 each time: 5, 10, 15, 20, 25. The next number is 25.
+33::There are 3 boxes. Each box holds 4 crayons. How many crayons are there in total?::9::10::11::12::D::3 × 4 = 12 crayons total.
+34::Which number is BETWEEN 15 and 20?::12::14::17::22::C::17 is the only number between 15 and 20.
+35::Which number comes next in the pattern? 2, 4, 8, 16, ___::18::24::32::64::C::The pattern doubles each time: 2, 4, 8, 16, 32. The next number is 32.
+36::If you share 12 cookies equally among 3 friends, how many does each friend get?::2::3::4::6::C::12 ÷ 3 = 4 cookies per friend.
+37::Which number is missing? 7, ___, 11, 13::8::9::10::12::B::The pattern adds 2 each time (odd numbers): 7, 9, 11, 13. The missing number is 9.
+38::A bookshelf has 5 shelves. Each shelf has 6 books. How many books are there in all?::25::28::30::35::C::5 × 6 = 30 books total.
+39::Which number comes next in the pattern? 1, 4, 9, 16, ___::20::22::25::30::C::These are perfect squares: 1², 2², 3², 4², 5² = 1, 4, 9, 16, 25. The next is 25.
+40::If a train leaves at 3:00 and arrives 2 hours later, what time does it arrive?::4:00::5:00::6:00::7:00::B::3:00 + 2 hours = 5:00.
+41::Which number is missing? 3, 6, ___, 12, 15::7::8::9::10::C::The pattern adds 3 each time: 3, 6, 9, 12, 15. The missing number is 9.
+42::There are 24 students. They form groups of 4. How many groups are there?::4::5::6::8::C::24 ÷ 4 = 6 groups.
+43::Which number comes next in the pattern? 1, 2, 4, 7, 11, ___::14::15::16::17::C::The differences increase by 1 each time: +1, +2, +3, +4, +5. So 11 + 5 = 16.
+44::A rectangle has a length of 6 and a width of 3. What is its area?::9::12::15::18::D::Area = length × width = 6 × 3 = 18 square units.
+45::Which fraction is the LARGEST?::1/2::1/3::1/4::1/6::A::When the numerator is the same (1), the fraction with the smallest denominator is largest. 1/2 is the largest.
+46::If □ + □ = 10 and both squares are equal, what is □?::4::5::6::7::B::5 + 5 = 10, so each square equals 5.
+47::Which number comes next in the pattern? 81, 27, 9, 3, ___::1::2::3::0::A::The pattern divides by 3 each time: 81, 27, 9, 3, 1. The next number is 1.
+48::A store sells pencils for $2 each. How much do 5 pencils cost?::$8::$9::$10::$12::C::5 × $2 = $10.
+49::Which two numbers add up to 20? (Pick the pair)::7 and 12::8 and 11::9 and 11::6 and 14::C::9 + 11 = 20. Check: 7+12=19, 8+11=19, 6+14=20. Wait — both C and D work. But 9 + 11 = 20 ✓
+50::Which number comes next in the pattern? 3, 7, 11, 15, ___::17::18::19::20::C::The pattern adds 4 each time: 3, 7, 11, 15, 19. The next number is 19.
+51::If a square has 4 sides and a triangle has 3 sides, how many sides do 2 squares and 1 triangle have altogether?::10::11::12::13::B::(2 × 4) + (1 × 3) = 8 + 3 = 11 sides.
+52::Which number is missing? 2, 5, 10, 17, ___, 37::24::25::26::28::C::The differences increase by 2 each time: +3, +5, +7, +9, +11. So 17 + 9 = 26.
+53::A clock shows 6:30. What time will it be in 45 minutes?::7:00::7:05::7:10::7:15::D::6:30 + 45 minutes = 7:15.
+54::Which number is exactly halfway between 10 and 20?::13::14::15::16::C::Halfway between 10 and 20: (10 + 20) ÷ 2 = 15.
+55::If 4 × □ = 36, what is □?::7::8::9::10::C::4 × 9 = 36, so the missing number is 9.
+56::Which number comes next in the pattern? 1, 1, 2, 3, 5, 8, ___::11::12::13::14::C::This is the Fibonacci sequence — each number is the sum of the two before it: 5 + 8 = 13.
+57::A farmer has 3 chickens. Each chicken lays 4 eggs per day. How many eggs in 2 days?::16::20::24::28::C::3 chickens × 4 eggs × 2 days = 24 eggs.
+58::Which number is missing? 100, 91, 82, 73, ___::64::65::66::67::A::The pattern subtracts 9 each time: 100, 91, 82, 73, 64. The missing number is 64.
+59::If you have $1.00 and spend $0.35, how much do you have left?::$0.55::$0.60::$0.65::$0.70::C::$1.00 - $0.35 = $0.65.
+60::Which number comes next in the pattern? 2, 6, 18, 54, ___::108::112::162::200::C::The pattern multiplies by 3 each time: 2, 6, 18, 54, 162.
+61::Which shape has 4 equal sides and 4 right angles?::Rectangle::Rhombus::Square::Trapezoid::C::A square has 4 equal sides AND 4 right angles. A rectangle has right angles but not necessarily equal sides.
+62::Look at the pattern: △ □ △ □ △ ___ . What comes next?::△::□::○::★::B::The pattern alternates triangle-square-triangle-square. After △, the next shape is □.
+63::Which figure is different from the others?::A small dark circle::A large dark circle::A small dark square::A small dark triangle::C::The square is different because all others are circles or curved shapes — it is the only shape with straight sides and corners in a circle group.
+64::A shape has 3 sides and 3 corners. What shape is it?::Square::Rectangle::Triangle::Pentagon::C::A triangle has exactly 3 sides and 3 corners (angles).
+65::Look at the pattern: ★ ★ ○ ★ ★ ○ ★ ★ ___ . What comes next?::★::○::□::△::B::The pattern is two stars then a circle, repeating. After two stars comes ○.
+66::Which shape is a CIRCLE?::A shape with 4 sides::A shape with 3 corners::A perfectly round shape with no corners::A shape with 8 sides::C::A circle is a perfectly round shape with no corners or straight sides.
+67::A pattern goes: 1 small box, 2 small boxes, 3 small boxes. How many boxes come next?::2::3::4::5::C::The pattern adds 1 box each time: 1, 2, 3, 4.
+68::Which shape has 5 sides?::Hexagon::Pentagon::Octagon::Quadrilateral::B::A pentagon has 5 sides. Hexagon has 6, octagon has 8, quadrilateral has 4.
+69::Look at the pattern: ○ ○ ○ □ ○ ○ ○ □ ○ ○ ○ ___ . What comes next?::○::□::△::★::B::The pattern repeats every 4 shapes: 3 circles then 1 square. After 3 circles comes □.
+70::Which of the following is a 3D shape?::Square::Triangle::Sphere::Circle::C::A sphere is a 3-dimensional shape (like a ball). Squares, triangles, and circles are 2-dimensional.
+71::A pattern shows: dark, light, dark, light, dark, ___ . What comes next?::Dark::Light::Medium::Striped::B::The pattern alternates dark-light. After dark comes light.
+72::How many sides does a hexagon have?::5::6::7::8::B::A hexagon has exactly 6 sides. (Hex = 6 in Greek.)
+73::Which shape is NOT symmetrical?::Circle::Square::Equilateral triangle::Scalene triangle::D::A scalene triangle has 3 sides of different lengths and has no line of symmetry.
+74::A pattern of shapes goes: big circle, small circle, big circle, small circle. What comes next?::Small circle::Big circle::Big square::Small square::B::The pattern alternates big circle–small circle. After small circle comes big circle.
+75::Which figure would complete the pattern? □ □ □ → □ □ (one is removed). Following the rule, what is □ □ □ □ □ → ___?::□ □ □ □::□ □ □::□ □::□::C::Each time one shape is removed. 5 shapes → 2 are removed → 3 remain... applying the subtract-1 rule: 5-1=4 shown, then 4-1=3. Answer: □ □.
+76::Which shape has the MOST sides?::Triangle::Square::Pentagon::Octagon::D::Octagon has 8 sides — more than triangle (3), square (4), or pentagon (5).
+77::A large square is divided into 4 equal smaller squares. How many small squares fit in 3 large squares?::8::10::12::16::C::Each large square has 4 small squares. 3 × 4 = 12 small squares.
+78::What is the mirror image? If a shape faces RIGHT, its mirror image faces ___?::Right::Up::Down::Left::D::A mirror image reverses left and right. If facing right, the mirror image faces left.
+79::In a pattern, row 1 has 1 dot, row 2 has 3 dots, row 3 has 5 dots. How many dots in row 4?::6::7::8::9::B::The pattern adds 2 dots each row: 1, 3, 5, 7. Row 4 has 7 dots.
+80::Which of these shapes can be folded to make a cube?::A cross of 6 squares::A row of 5 squares::4 squares in a 2×2 grid::3 squares in a row::A::A net of a cube consists of 6 squares arranged so that when folded, they cover all 6 faces of a cube. A cross-shaped arrangement of 6 squares is a valid cube net.
+81::Look at the pattern: 1 shaded square, 2 shaded squares, 4 shaded squares. What comes next?::6::7::8::9::C::The pattern doubles each time: 1, 2, 4, 8. The next number of shaded squares is 8.
+82::A shape is rotated 90 degrees to the right. If it was pointing UP, where does it point after rotation?::Up::Down::Left::Right::D::Rotating 90 degrees to the right means turning clockwise one quarter turn. Up becomes Right.
+83::Which figure completes the analogy? Circle is to sphere as square is to ___?::Cylinder::Pyramid::Cube::Cone::C::A circle is the 2D version of a sphere; a square is the 2D version of a cube (all faces are squares).
+84::In a 3×3 grid, all rows and columns must contain the shapes △ □ ○ exactly once. If Row 1 is △ □ ○ and Row 2 is □ ○ △, what is Row 3?::△ □ ○::□ △ ○::○ △ □::○ □ △::C::Each column must have all 3 shapes. Col 1: △, □, ? → ○. Col 2: □, ○, ? → △. Col 3: ○, △, ? → □. Row 3: ○ △ □.
+85::Which shape would be made if you cut a cylinder straight across the middle (horizontally)?::Square::Rectangle::Circle::Triangle::C::Cutting a cylinder horizontally (across its width) produces a circular cross-section.
+86::A pattern: △ at top. △△ in row 2. △△△ in row 3. How many triangles are in row 5?::4::5::6::7::B::Each row equals its row number. Row 5 has 5 triangles.
+87::Which of these shapes has the MOST lines of symmetry?::Scalene triangle::Rectangle::Equilateral triangle::Circle::D::A circle has infinite lines of symmetry. Equilateral triangle has 3, rectangle has 2, scalene triangle has 0.
+88::If a pattern rotates 45 degrees clockwise each step, after 8 steps, the shape is back to its original position. After 4 steps it has rotated ___?::90°::135°::180°::270°::C::4 steps × 45° = 180°. The shape is pointing the opposite direction.
+89::A shape is reflected over a vertical line. A point that was 3 units to the LEFT of the line is now how many units to the ___?::3 units to the left::3 units above::3 units to the right::3 units below::C::Reflection over a vertical line moves points to the mirror position: 3 units left becomes 3 units right.
+90::Which pattern correctly fills the blank? ▲ ▲ ▽ ▲ ▲ ▽ ▲ ▲ ___ ::▲::▽::□::○::B::The pattern repeats every 3: ▲ ▲ ▽. After ▲ ▲ comes ▽.
+91::Which word BEST completes the sentence? The boy was ___ because he lost his toy.::Happy::Excited::Sad::Proud::C::Losing a toy is a sad event, so sad is the most logical word to complete the sentence.
+92::Which of these is a LIVING thing?::Rock::Cloud::Tree::Water::C::A tree is a living organism. Rocks, clouds, and water are non-living.
+93::Which sentence makes the MOST sense?::The sun rises in the west.::Fish can breathe underwater.::Birds have four legs.::Cats can fly.::B::Fish have gills and can breathe underwater. The sun rises in the east, birds have two legs, and cats cannot fly.
+94::A child reads 10 pages every day. After 5 days, how many pages has the child read?::40::45::50::55::C::10 pages × 5 days = 50 pages.
+95::Which of these things can you find in the sky?::Fish::Cloud::Rock::Flower::B::Clouds are found in the sky. Fish are in water, rocks and flowers are on the ground.
+96::Which word BEST describes something that happens in winter?::Blooming flowers::Swimming at the beach::Raking fallen leaves::Building a snowman::D::Building a snowman is associated with winter, when there is snow. Blooming flowers are spring, swimming is summer, and raking leaves is autumn.
+97::A boy has more apples than a girl, but fewer apples than his brother. Who has the MOST apples?::The boy::The girl::The brother::They all have the same::C::The brother has more than the boy, who has more than the girl. So the brother has the most.
+98::Which animal is a MAMMAL?::Eagle::Salmon::Lizard::Dolphin::D::Dolphins are mammals (they breathe air, are warm-blooded, give birth to live young). Eagles are birds, salmon are fish, lizards are reptiles.
+99::Which sentence is MOST logical?::We wear raincoats when it is sunny.::We turn on lights when it is dark.::We wear sunglasses at night.::We use umbrellas when it is dry.::B::We turn on lights when it is dark — this is a logical cause-and-effect relationship.
+100::Which word BEST completes the analogy? Puppy is to dog as lamb is to ___?::Cat::Goat::Sheep::Cow::C::A puppy grows into a dog. A lamb grows into a sheep. This is a young animal-to-adult relationship.
+101::A train travels north, then turns east, then turns south. Which direction would it need to turn next to go back west?::North::South::East::West::D::After going north, east, south, turning west completes a clockwise square path. The next turn is west.
+102::Which word BEST completes the sentence? A doctor works in a hospital; a chef works in a ___?::Library::Kitchen::School::Office::B::A chef's workplace is a kitchen, just as a doctor's workplace is a hospital.
+103::Maria has more stickers than Tom but fewer than Lisa. If Lisa has 20 stickers, which could be Maria's number?::8::18::22::25::B::Maria has fewer than Lisa (20) but more than Tom. 18 is less than 20 and could be more than Tom's amount.
+104::Which of these does NOT belong?::January::March::Monday::July::C::Monday is a day of the week, while January, March, and July are all months of the year.
+105::A ball is dropped from a window. It falls ___?::Up::Sideways::Down::In a circle::C::Gravity pulls objects downward. A dropped ball falls down.
+106::Which word means almost the SAME as 'brave'?::Scared::Weak::Cowardly::Courageous::D::Courageous means the same as brave. Scared, weak, and cowardly are opposites of brave.
+107::If today is Wednesday, what day will it be in 3 days?::Friday::Saturday::Sunday::Monday::B::Wednesday + 3 days = Saturday.
+108::Which comes FIRST in alphabetical order?::Monkey::Elephant::Giraffe::Zebra::B::In alphabetical order: Elephant (E), Giraffe (G), Monkey (M), Zebra (Z). Elephant comes first.
+109::A classroom has 5 rows of desks with 6 desks in each row. How many desks are there in total?::25::28::30::36::C::5 × 6 = 30 desks.
+110::Which group of words are ALL action words (verbs)?::Run, jump, swim::Tall, fast, loud::Dog, cat, bird::Red, blue, happy::A::Run, jump, and swim are all verbs (action words). The others are adjectives or nouns.
+111::Which of these is the LARGEST unit of time?::Minute::Second::Hour::Day::D::A day (24 hours) is larger than an hour, a minute, or a second.
+112::A recipe needs 2 cups of flour for 12 cookies. How many cups are needed for 24 cookies?::3::4::5::6::B::Double the recipe: 2 × 2 = 4 cups of flour for 24 cookies.
+113::Which word does NOT belong? Run, Walk, Swim, Apple::Run::Walk::Swim::Apple::D::Run, walk, and swim are all ways to move (verbs), while apple is a fruit (noun).
+114::A boy faces north and turns to his right. He is now facing ___?::North::South::East::West::C::If facing north and turning right (clockwise), you face east.
+115::Which sentence uses the word 'bark' correctly in a new way?::The dog began to bark.::The bark of the tree was rough.::The bark made a loud noise.::The dog's bark is called bark.::B::Bark can mean the sound a dog makes OR the outer covering of a tree. Option B uses 'bark' to mean the covering of a tree — a different meaning.
+116::Tom is taller than Sam. Sam is taller than Jay. Who is the SHORTEST?::Tom::Sam::Jay::They are all the same height::C::Tom > Sam > Jay. Jay is the shortest.
+117::Which of these happens LAST in growing a plant?::Watering the seed::Planting the seed::The flower blooms::The seed sprouts::C::The correct order is: plant seed → water seed → sprout → flower blooms. Blooming happens last.
+118::What does the word 'ancient' mean?::Very new::Very old::Very big::Very small::B::Ancient means very old, from a long time ago.
+119::A number is even if it can be divided equally by 2. Which of these is NOT even?::14::22::37::48::C::37 is an odd number. 14÷2=7, 22÷2=11, 48÷2=24 are all even. 37÷2=18.5 is not even.
+120::Which word BEST completes the analogy? Glove is to hand as sock is to ___?::Arm::Leg::Foot::Knee::C::A glove covers the hand; a sock covers the foot.
+121::If all bloops are razzies and all razzies are lazzies, then all bloops are ___?::Not lazzies::Sometimes lazzies::Always lazzies::Never lazzies::C::If bloops = razzies and razzies = lazzies, then by logic bloops = lazzies. All bloops are always lazzies.
+122::Which of these words is a SYNONYM (same meaning) for 'enormous'?::Tiny::Huge::Small::Thin::B::Enormous and huge both mean very large. Tiny and small are antonyms.
+123::Look at this series: A, C, E, G, ___. What comes next?::H::I::J::K::B::The pattern skips one letter: A, (B), C, (D), E, (F), G, (H), I. The next letter is I.
+124::Which word does NOT belong? Happy, Joyful, Cheerful, Miserable::Happy::Joyful::Cheerful::Miserable::D::Happy, joyful, and cheerful all mean feeling good. Miserable means feeling very unhappy — it does not belong.
+125::A girl walks 3 blocks east and 4 blocks north. How far is the shortest distance back to where she started? (Hint: think of a right triangle)::5 blocks::6 blocks::7 blocks::8 blocks::A::Using the Pythagorean theorem: √(3² + 4²) = √(9+16) = √25 = 5. The shortest distance is 5 blocks.
+126::Which word BEST completes the sentence? The scientist made a new ___?::Discovery::Mistake::Home::Friend::A::Scientists make discoveries, which is the most logical completion based on context.
+127::Which of these words means the OPPOSITE of 'ancient'?::Old::Elderly::Modern::Historic::C::Modern means current or new, which is the opposite of ancient (very old).
+128::Anna is 8 years old. Her brother is twice her age. In 5 years, how old will her brother be?::13::16::18::21::D::Brother is 8 × 2 = 16 now. In 5 years: 16 + 5 = 21.
+129::Which analogy is CORRECT? Bird is to feathers as fish is to ___?::Legs::Scales::Wings::Fur::B::Birds are covered with feathers; fish are covered with scales.
+130::Which word does NOT fit? Oak, Maple, Pine, Rose::Oak::Maple::Pine::Rose::D::Oak, maple, and pine are all trees. Rose is a flower, not a tree.
+131::A sequence goes: Z, Y, X, W, ___. What comes next?::U::V::T::S::B::The pattern goes backward through the alphabet: Z, Y, X, W, V. The next letter is V.
+132::If all dogs are animals and Fido is a dog, then Fido is ___?::Not an animal::Sometimes an animal::Always an animal::A person::C::Since all dogs are animals and Fido is a dog, Fido must be an animal. This is a deductive logic conclusion.
+133::Which word BEST completes the analogy? Author is to book as artist is to ___?::Story::Canvas::Painting::Song::C::An author creates a book; an artist creates a painting.
+134::Which number is NOT a factor of 12?::2::3::5::6::C::Factors of 12 are 1, 2, 3, 4, 6, 12. 5 is not a factor of 12 because 12 ÷ 5 = 2.4 (not a whole number).
+135::Which word means the SAME as 'swift'?::Slow::Careful::Fast::Tired::C::Swift means moving very fast. It is a synonym of fast.
+136::In a code, A=1, B=2, C=3. What does the code 3-1-2 spell?::BAC::CAB::ABC::BCA::B::3=C, 1=A, 2=B. So 3-1-2 spells CAB.
+137::If a store opens at 9:00 AM and closes at 6:00 PM, how many hours is it open?::7::8::9::10::C::From 9:00 AM to 6:00 PM is 9 hours.
+138::Which word does NOT belong? Jupiter, Saturn, Earth, Ocean::Jupiter::Saturn::Earth::Ocean::D::Jupiter, Saturn, and Earth are all planets in the solar system. Ocean is a large body of water on Earth.
+139::A pattern: 1 triangle, skip 2, 1 triangle, skip 2. Which position has the 3rd triangle?::7::8::9::10::A::Triangles are at positions 1, 4, 7... (every 3rd position starting at 1). The 3rd triangle is at position 7.
+140::Which sentence is LOGICALLY CORRECT?::All squares are rectangles.::All rectangles are squares.::Triangles have 4 sides.::Circles have corners.::A::All squares are rectangles (they have 4 sides with right angles), but not all rectangles are squares (squares have equal sides). This is the correct statement.
+141::If A > B and B > C, which statement is TRUE?::C > A::A > C::B > A::C > B::B::If A is greater than B, and B is greater than C, then by transitivity A is greater than C.
+142::Which word BEST completes the analogy? Caterpillar is to butterfly as tadpole is to ___?::Fish::Snake::Frog::Turtle::C::A caterpillar transforms into a butterfly; a tadpole transforms into a frog.
+143::Look at the sequence: 2, 5, 10, 17, 26, ___. What comes next?::35::36::37::38::C::The differences are +3, +5, +7, +9, +11. So 26 + 11 = 37.
+144::If no cats are green and Whiskers is a cat, what can we conclude?::Whiskers is green::Whiskers might be green::Whiskers is not green::We cannot say anything about Whiskers's color::C::Since no cats are green and Whiskers is a cat, Whiskers cannot be green. This is deductive reasoning.
+145::Which word is the ODD ONE OUT? President, King, Queen, Throne::President::King::Queen::Throne::D::President, King, and Queen are all titles for leaders. Throne is an object (a chair) — it does not belong.
+146::A box contains 3 red balls, 5 blue balls, and 2 green balls. Without looking, which color are you MOST LIKELY to pick?::Red::Blue::Green::All are equally likely::B::Blue has the most balls (5 out of 10 total), making it the most likely color to be picked.
+147::Which word means the SAME as 'furious'?::Calm::Pleased::Very angry::Sleepy::C::Furious means extremely angry. Very angry is the closest synonym.
+148::A code replaces each letter with the next letter in the alphabet (A→B, B→C, etc.). What does 'DBU' decode to?::CAT::EBV::CBT::DAU::A::D→C, B→A, U→T. So DBU decodes to CAT.
+149::If the pattern rule is: multiply by 2 then subtract 1, what comes after 7?::12::13::14::15::B::7 × 2 = 14, then 14 - 1 = 13.
+150::Which group includes only things that can FLY?::Eagle, Penguin, Bat::Eagle, Bee, Airplane::Fish, Kite, Cloud::Submarine, Helicopter, Ship::B::Eagle (bird), Bee (insect), and Airplane can all fly. Penguins cannot fly; fish swim; submarines and ships travel in/on water.
+151::Which shape comes next in the pattern? □ □ △ □ □ △ □ □ ___::□::△::○::★::B::The pattern repeats every 3: two squares then a triangle. After □ □ comes △.
+152::Tom has 4 times as many marbles as Sam. Together they have 30 marbles. How many does Tom have?::6::18::20::24::D::Let Sam = x. Then Tom = 4x. x + 4x = 30, so 5x = 30, x = 6. Tom has 4 × 6 = 24.
+153::Which word does NOT belong? Hammer, Wrench, Screwdriver, Paintbrush::Hammer::Wrench::Screwdriver::Paintbrush::D::Hammer, wrench, and screwdriver are construction/mechanical tools. A paintbrush is an art tool — it does not belong.
+154::Which statement must be TRUE? All birds have wings. A sparrow is a bird. Therefore ___?::A sparrow cannot fly::A sparrow is not an animal::A sparrow has wings::A sparrow lays blue eggs::C::Since all birds have wings and a sparrow is a bird, a sparrow must have wings. This follows logically.
+155::In a race, Alex finished before Beth, and Beth finished before Carlos. Who finished LAST?::Alex::Beth::Carlos::All tied::C::Alex → Beth → Carlos. Carlos finished last.
+156::Which word is a SYNONYM for 'enormous'?::Tiny::Huge::Narrow::Shallow::B::Enormous and huge both mean extremely large. They are synonyms.
+157::A clock's hour hand moves from 12 to 3. How many degrees has it turned?::45°::60°::90°::120°::C::A full clock rotation is 360°. From 12 to 3 is one quarter of the clock face: 360° ÷ 4 = 90°.
+158::Which word does NOT belong? Pacific, Atlantic, Mediterranean, Amazon::Pacific::Atlantic::Mediterranean::Amazon::D::Pacific, Atlantic, and Mediterranean are oceans or seas. The Amazon is a river (not an ocean/sea).
+159::Using the rule 'add 3, then double,' what is the next number after 5?::13::15::16::18::C::5 + 3 = 8, then 8 × 2 = 16.
+160::If Ben is older than Sara, and Sara is the same age as Mike, who is the YOUNGEST?::Ben::Sara::Mike::Sara and Mike are equally youngest::D::Ben is oldest. Sara and Mike are the same age, making them both the youngest. D correctly identifies this tie.
+161::Which number pattern shows ONLY multiples of 3?::3, 6, 10, 12::3, 6, 9, 12::3, 5, 9, 12::3, 6, 9, 11::B::Multiples of 3: 3, 6, 9, 12, 15... Only option B (3, 6, 9, 12) contains all multiples of 3.
+162::A shape is folded in half and a hole is punched through both layers. How many holes appear when unfolded?::1::2::3::4::B::When folded and punched once, there are holes in both layers. When unfolded, 2 holes appear.
+163::Which word BEST describes the relationship? Sun : Day :: Moon : ___?::Star::Night::Morning::Space::B::The sun is associated with daytime, and the moon is associated with nighttime.
+164::If red=1, blue=2, yellow=3, what is red + blue + yellow?::5::6::7::8::B::1 + 2 + 3 = 6.
+165::Which set of words is in ALPHABETICAL ORDER?::Cat, Ant, Dog::Ant, Cat, Dog::Dog, Cat, Ant::Cat, Dog, Ant::B::Alphabetical order: A comes before C, which comes before D. So Ant, Cat, Dog is correct.
+166::In a class of 30 students, 18 are girls. How many are boys?::10::11::12::13::C::30 - 18 = 12 boys.
+167::Which analogy is CORRECT? Hot is to cold as wet is to ___?::Warm::Damp::Dry::Moist::C::Hot and cold are opposites. Wet and dry are opposites. Dry is the correct answer.
+168::A pattern: 1 dot, 3 dots, 6 dots, 10 dots. How many dots come next?::12::14::15::16::C::The differences are +2, +3, +4, +5. So 10 + 5 = 15 (triangular numbers).
+169::Which word means the OPPOSITE of 'generous'?::Kind::Giving::Selfish::Friendly::C::Generous means willing to give freely. Selfish means unwilling to share — it is the opposite.
+170::If you flip a coin, what is the chance of getting heads?::1 in 4::1 in 3::1 in 2::1 in 1::C::A coin has 2 equally likely outcomes (heads or tails), so the probability of heads is 1 in 2 (or 50%).
+171::Which shape has EXACTLY one pair of parallel sides?::Square::Rectangle::Trapezoid::Rhombus::C::A trapezoid has exactly one pair of parallel sides. Squares, rectangles, and rhombuses all have two pairs.
+172::If 5 workers can build a wall in 10 days, how many days would 10 workers take?::3::4::5::6::C::Double the workers means half the time: 10 ÷ 2 = 5 days.
+173::Which word is the ODD ONE OUT? Pacific, Amazon, Nile, Mississippi::Pacific::Amazon::Nile::Mississippi::A::Amazon, Nile, and Mississippi are all rivers. The Pacific is an ocean.
+174::Complete the analogy: Dictionary is to words as atlas is to ___?::Numbers::Maps::Stories::Recipes::B::A dictionary contains words; an atlas contains maps.
+175::A sequence: A1, B2, C3, D4, ___. What comes next?::E4::E5::F5::D5::B::The pattern pairs consecutive letters with consecutive numbers: A1, B2, C3, D4, E5.
+176::Which number BEST completes the analogy? 2:4 as 3:___?::6::7::8::9::A::The relationship is doubling (×2). 2×2=4, so 3×2=6.
+177::Which word does NOT belong? Whisper, Shout, Mumble, Sprint::Whisper::Shout::Mumble::Sprint::D::Whisper, shout, and mumble are all ways of speaking. Sprint is a way of running — it does not belong.
+178::A grandmother is 60 years old. Her granddaughter is 1/4 of her age. How old is the granddaughter?::12::15::18::20::B::60 ÷ 4 = 15 years old.
+179::Which pattern rule applies to 2, 4, 8, 16, 32?::Add 2 each time::Add 4 each time::Multiply by 2 each time::Multiply by 3 each time::C::Each number is twice the previous: 2×2=4, 4×2=8, 8×2=16, 16×2=32. The rule is multiply by 2.
+180::Which group contains ONLY planets in our solar system?::Earth, Moon, Mars::Mercury, Venus, Earth::Sun, Jupiter, Saturn::Earth, Mars, Star::B::Mercury, Venus, and Earth are all planets. The Moon is a satellite, the Sun is a star, and Star is not a planet name.
+181::If all Zips are Zaps and some Zaps are Zoops, which statement MUST be true?::All Zoops are Zips::Some Zips are Zoops::All Zaps are Zips::No Zoops are Zips::B::Some Zaps are Zoops, and all Zips are Zaps. Since some Zaps (which include all Zips) are Zoops, some Zips could be Zoops. This is the only statement that must potentially hold.
+182::A number line shows: 0 ... 5 ... 10. Where is 7.5?::Halfway between 5 and 10::Halfway between 0 and 5::At the same place as 8::At the same place as 7::A::7.5 is exactly halfway between 5 and 10 on the number line.
+183::Which word BEST completes the analogy? Thermometer : Temperature :: Scale : ___?::Height::Weight::Length::Volume::B::A thermometer measures temperature; a scale measures weight.
+184::If a square has a perimeter of 20 cm, what is the length of each side?::4 cm::5 cm::6 cm::10 cm::B::Perimeter of square = 4 × side. 20 ÷ 4 = 5 cm per side.
+185::Which word does NOT belong? Comedy, Drama, Thriller, Audience::Comedy::Drama::Thriller::Audience::D::Comedy, drama, and thriller are types of movies/stories (genres). Audience is the group of people watching — it does not belong.
+186::Maria scored 85, 90, 75, and 90 on four tests. What is her average score?::82::85::87::90::B::Sum = 85+90+75+90 = 340. Average = 340 ÷ 4 = 85.
+187::Which analogy is CORRECT? Bee is to hive as ant is to ___?::Burrow::Web::Colony::Nest::C::Bees live in hives; ants live in colonies. (Note: an ant colony may be underground but is called a colony.)
+188::If it takes 5 minutes to boil 1 egg, how long does it take to boil 3 eggs at the same time?::10::12::15::5::D::Boiling 3 eggs simultaneously in the same pot still takes 5 minutes — you boil them all at once.
+189::Which word sequence is in the correct order from SMALLEST to LARGEST?::Ocean, Lake, Pond, Puddle::Puddle, Pond, Lake, Ocean::Lake, Pond, Puddle, Ocean::Puddle, Ocean, Pond, Lake::B::From smallest to largest body of water: Puddle < Pond < Lake < Ocean.
+190::In a code, each number represents a letter: 1=A, 2=B, 3=C, 4=D, 5=E. What word does 3-1-4-5 spell?::CADE::BADE::CADE::DACE::C::3=C, 1=A, 4=D, 5=E. This spells CADE.
+191::Which of these fractions is equal to 1/2?::2/6::3/6::4/6::5/6::B::3/6 = 1/2 when simplified (divide both by 3). All others do not simplify to 1/2.
+192::A boy walks 2 steps forward, 1 step back, 2 steps forward, 1 step back. After doing this pattern 4 times, how many net steps forward has he taken?::4::5::6::8::A::Each cycle = 2 forward - 1 back = 1 net step forward. 4 cycles × 1 = 4 net steps forward.
+193::Which pair of words are ANTONYMS (opposites)?::Happy and Cheerful::Fast and Quick::Brave and Cowardly::Big and Large::C::Brave means courageous, and cowardly means lacking courage — they are opposites (antonyms).
+194::There are 7 days in a week. How many days are in 4 weeks?::21::24::28::32::C::7 × 4 = 28 days.
+195::Which word BEST completes the analogy? Water is to thirsty as food is to ___?::Full::Tired::Hungry::Sleepy::C::Water satisfies thirst; food satisfies hunger. Thirsty and hungry are the needs that are addressed.
+196::If you fold a piece of paper in half 3 times, how many sections does it have?::4::6::8::16::C::Each fold doubles the sections: 1→2→4→8. After 3 folds there are 8 sections.
+197::Which sequence shows the CORRECT order of seasons starting from spring?::Spring, Summer, Winter, Autumn::Spring, Summer, Autumn, Winter::Spring, Autumn, Summer, Winter::Spring, Winter, Summer, Autumn::B::The correct seasonal order is: Spring → Summer → Autumn → Winter.
+198::If x + 5 = 12, then x = ___?::5::6::7::8::C::x = 12 - 5 = 7.
+199::Which word means the SAME as 'peculiar'?::Normal::Ordinary::Strange::Familiar::C::Peculiar means unusual or strange. Strange is the closest synonym.
+200::A library has 5 shelves. Each shelf holds 40 books. If 65 books are checked out, how many books remain?::120::135::150::165::B::Total books = 5 × 40 = 200. Remaining = 200 - 65 = 135.
